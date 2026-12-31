@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bangla Audiobook Library</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Bangla Audiobook Library</h1>
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Search title or author..." />
+      <select id="filterSelect">
+        <option value="ALL">All</option>
+        <option value="EN→BN">Translated (EN→BN)</option>
+        <option value="BN">Direct Bangla (BN)</option>
+      </select>
+      <label class="file-btn">
+        Play Local MP3
+        <input id="localAudioInput" type="file" accept="audio/*" hidden />
+      </label>
+    </div>
+  </header>
+
+  <main id="libraryGrid" class="grid"></main>
+
+  <footer class="player">
+    <div class="now-playing">
+      <strong id="nowTitle">Nothing playing</strong>
+      <span id="nowMeta">Pick a book or load a local MP3</span>
+    </div>
+    <div class="player-controls">
+      <button id="backBtn" type="button">-15s</button>
+      <button id="playBtn" type="button">Play</button>
+      <button id="fwdBtn" type="button">+30s</button>
+      <select id="speedSelect">
+        <option value="0.75">0.75x</option>
+        <option value="1" selected>1x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2x</option>
+      </select>
+    </div>
+    <div class="seek-row">
+      <span id="currentTime">0:00</span>
+      <input id="seekBar" type="range" min="0" max="100" value="0" step="0.1" />
+      <span id="durationTime">0:00</span>
+    </div>
+    <audio id="audioPlayer" preload="metadata"></audio>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

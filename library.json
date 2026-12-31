@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sample-bn",
+    "title": "Sample Bangla Audiobook",
+    "author": "Demo Author",
+    "type": "BN",
+    "voice": "Direct Audio",
+    "coverUrl": "",
+    "audioUrl": "audiobooks/sample.mp3",
+    "duration": "Demo"
+  }
+]
