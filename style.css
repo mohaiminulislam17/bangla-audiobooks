@@ -70,3 +70,25 @@ input, select, .file-btn, button {
 @media (max-width: 600px) {
   .grid { grid-template-columns: 1fr; padding: 12px; }
 }
+
+.chapter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.chapter-btn {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.chapter-btn.active {
+  background: #2563eb;
+  border-color: #2563eb;
+}
