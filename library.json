@@ -8,5 +8,15 @@
     "coverUrl": "",
     "audioUrl": "audiobooks/sample.mp3",
     "duration": "Demo"
+  },
+  {
+    "id": "chapter-1-bn",
+    "title": "Chapter 1 (Bangla)",
+    "author": "Your Author",
+    "type": "EN→BN",
+    "voice": "Nabanita",
+    "coverUrl": "",
+    "audioUrl": "audiobooks/chapter1.mp3",
+    "duration": "Short Test"
   }
 ]
